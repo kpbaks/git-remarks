@@ -29,3 +29,6 @@ vendor/
 .DS_Store
 Thumbs.db
 
+# Nix build
+/result
+/.direnv/
